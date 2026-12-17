@@ -16,9 +16,10 @@ import sys
 PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_DB = os.path.join(PROJECT_DIR, "linkedin.db")
 DEFAULT_OUT = os.path.join(PROJECT_DIR, "dashboard.html")
-PROFILE_PIC = os.path.join(
-    os.path.expanduser("~"),
-    "Obsidian/Laibyte/_default/_attachments/profile-pic.jpeg",
+# Optional profile picture shown in the dashboard header.
+# Set LINKEDIN_PROFILE_PIC to a JPEG path, or drop profile-pic.jpeg next to this file.
+PROFILE_PIC = os.path.expanduser(
+    os.environ.get("LINKEDIN_PROFILE_PIC", os.path.join(PROJECT_DIR, "profile-pic.jpeg"))
 )
 
 
