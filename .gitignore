@@ -27,3 +27,6 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
+# Personal profile picture (optional)
+profile-pic.jpeg
